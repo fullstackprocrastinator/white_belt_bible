@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-labelledby="title desc">
+  <title id="title">Spider lasso guard diagram</title>
+  <desc id="desc">Bottom player controls sleeves with feet and a lasso around one arm.</desc>
+  <rect width="520" height="360" rx="18" fill="#f7f6f1"/>
+  <rect x="32" y="32" width="456" height="296" rx="14" fill="#dbe9f2" stroke="#c7d7df" stroke-width="3"/>
+  <circle cx="260" cy="76" r="28" fill="#17483a"/>
+  <rect x="220" y="108" width="80" height="96" rx="30" fill="#17483a"/>
+  <path d="M224 132 C178 148 142 178 116 218" fill="none" stroke="#17483a" stroke-width="22" stroke-linecap="round"/>
+  <path d="M296 132 C342 148 378 178 404 218" fill="none" stroke="#17483a" stroke-width="22" stroke-linecap="round"/>
+  <path d="M236 200 C216 238 206 276 206 310" fill="none" stroke="#17483a" stroke-width="24" stroke-linecap="round"/>
+  <path d="M284 200 C304 238 314 276 314 310" fill="none" stroke="#17483a" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="260" cy="282" r="27" fill="#ffffff" stroke="#161816" stroke-width="3"/>
+  <rect x="216" y="226" width="88" height="58" rx="24" fill="#ffffff" stroke="#161816" stroke-width="3"/>
+  <path d="M224 234 C176 204 144 170 118 126" fill="none" stroke="#ffffff" stroke-width="23" stroke-linecap="round"/>
+  <path d="M296 234 C344 204 376 170 402 126" fill="none" stroke="#ffffff" stroke-width="23" stroke-linecap="round"/>
+  <path d="M124 126 C154 120 184 128 210 152" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
+  <path d="M124 126 C154 120 184 128 210 152" fill="none" stroke="#161816" stroke-width="5" stroke-linecap="round"/>
+  <line x1="118" y1="126" x2="116" y2="218" stroke="#b45f3d" stroke-width="4" stroke-dasharray="8 7"/>
+  <line x1="402" y1="126" x2="404" y2="218" stroke="#b45f3d" stroke-width="4" stroke-dasharray="8 7"/>
+  <text x="260" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#65716c">Spider / lasso</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-labelledby="title desc">
+  <title id="title">Turtle position diagram</title>
+  <desc id="desc">Bottom player is curled on hands and knees while the top player controls from the side.</desc>
+  <rect width="520" height="360" rx="18" fill="#f7f6f1"/>
+  <rect x="32" y="32" width="456" height="296" rx="14" fill="#f4dfd3" stroke="#e0bea9" stroke-width="3"/>
+  <circle cx="310" cy="90" r="27" fill="#17483a"/>
+  <rect x="266" y="118" width="92" height="108" rx="36" fill="#17483a"/>
+  <path d="M270 146 C224 164 188 194 164 232" fill="none" stroke="#17483a" stroke-width="24" stroke-linecap="round"/>
+  <path d="M350 146 C394 166 420 198 432 238" fill="none" stroke="#17483a" stroke-width="24" stroke-linecap="round"/>
+  <path d="M286 220 C260 254 244 286 238 314" fill="none" stroke="#17483a" stroke-width="26" stroke-linecap="round"/>
+  <path d="M334 220 C362 254 384 280 412 300" fill="none" stroke="#17483a" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="210" cy="240" r="24" fill="#ffffff" stroke="#161816" stroke-width="3"/>
+  <rect x="182" y="188" width="110" height="70" rx="35" fill="#ffffff" stroke="#161816" stroke-width="3"/>
+  <path d="M188 220 C150 224 122 242 100 272" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
+  <path d="M286 220 C322 224 350 242 372 272" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
+  <path d="M204 256 C182 284 154 300 124 300" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
+  <path d="M264 256 C286 284 314 300 344 300" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
+  <path d="M184 188 C220 176 258 176 292 188" fill="none" stroke="#161816" stroke-width="5" stroke-linecap="round"/>
+  <text x="260" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#65716c">Turtle</text>
+</svg>

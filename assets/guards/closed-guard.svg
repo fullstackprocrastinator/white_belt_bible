@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-labelledby="title desc">
+  <title id="title">Closed guard diagram</title>
+  <desc id="desc">Top player kneeling inside the bottom player's locked legs.</desc>
+  <rect width="520" height="360" rx="18" fill="#f7f6f1"/>
+  <rect x="32" y="32" width="456" height="296" rx="14" fill="#dbe9f2" stroke="#c7d7df" stroke-width="3"/>
+  <circle cx="260" cy="72" r="28" fill="#17483a"/>
+  <rect x="214" y="100" width="92" height="120" rx="36" fill="#17483a"/>
+  <path d="M224 130 C180 150 158 178 146 220" fill="none" stroke="#17483a" stroke-width="24" stroke-linecap="round"/>
+  <path d="M296 130 C340 150 362 178 374 220" fill="none" stroke="#17483a" stroke-width="24" stroke-linecap="round"/>
+  <path d="M226 214 C188 238 177 276 190 302" fill="none" stroke="#17483a" stroke-width="26" stroke-linecap="round"/>
+  <path d="M294 214 C332 238 343 276 330 302" fill="none" stroke="#17483a" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="260" cy="284" r="27" fill="#ffffff" stroke="#161816" stroke-width="3"/>
+  <rect x="219" y="194" width="82" height="82" rx="32" fill="#ffffff" stroke="#161816" stroke-width="3"/>
+  <path d="M210 234 C158 214 128 180 118 142" fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round"/>
+  <path d="M310 234 C362 214 392 180 402 142" fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round"/>
+  <path d="M116 142 C172 118 229 126 260 162" fill="none" stroke="#161816" stroke-width="5" stroke-linecap="round"/>
+  <path d="M404 142 C348 118 291 126 260 162" fill="none" stroke="#161816" stroke-width="5" stroke-linecap="round"/>
+  <path d="M211 268 C178 295 148 304 116 288" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round"/>
+  <path d="M309 268 C342 295 372 304 404 288" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round"/>
+  <text x="260" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#65716c">Closed guard</text>
+</svg>

@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A complete Brazilian Jiu-Jitsu white belt roadmap with guard directory, escape plans, training checklists, and joint strengthening routines."
+    />
+    <title>BJJ White Belt Bible</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="BJJ White Belt Bible home">
+        <span class="brand-mark">WB</span>
+        <span>BJJ White Belt Bible</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#roadmap">Roadmap</a>
+        <a href="#guards">Guards</a>
+        <a href="#escapes">Escapes</a>
+        <a href="#armor">Joint Armor</a>
+        <a href="#plan">Training Plan</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">White belt to blue belt readiness</p>
+          <h1 id="hero-title">The mat-side bible for building calm, dangerous fundamentals.</h1>
+          <p class="hero-lede">
+            A simple roadmap for survival, escapes, guard recognition, passing habits, joint care,
+            rules, etiquette, and the training structure most white belts need before blue belt.
+          </p>
+          <div class="hero-actions" aria-label="Quick actions">
+            <a class="primary-action" href="#roadmap">Start the roadmap</a>
+            <a class="secondary-action" href="#guards">Open guard directory</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Progress dashboard">
+          <div class="score-card">
+            <span class="score-label">Readiness score</span>
+            <strong id="readinessScore">0%</strong>
+            <div class="progress-track" aria-hidden="true">
+              <div id="readinessBar" class="progress-fill"></div>
+            </div>
+          </div>
+          <div class="hero-grid">
+            <div>
+              <strong>9</strong>
+              <span>guard types</span>
+            </div>
+            <div>
+              <strong>42</strong>
+              <span>skills to tick off</span>
+            </div>
+            <div>
+              <strong>9</strong>
+              <span>joint routines</span>
+            </div>
+            <div>
+              <strong>3</strong>
+              <span>weekly templates</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-strip" aria-label="Core principles">
+        <article>
+          <span>01</span>
+          <strong>Survive first</strong>
+          <p>Posture, frames, breathing, and tapping early keep you trainable.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <strong>Escape reliably</strong>
+          <p>Blue belts are built on mount, side control, back, and closed guard escapes.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <strong>Recognize guards</strong>
+          <p>Name the shape, remove the threat, and pass with one clear route.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <strong>Train the joints</strong>
+          <p>Wrists, shoulders, neck, hips, knees, and ankles need boring consistency.</p>
+        </article>
+      </section>
+
+      <section class="section-shell" id="roadmap" aria-labelledby="roadmap-title">
+        <div class="section-heading">
+          <p class="eyebrow">Promotion roadmap</p>
+          <h2 id="roadmap-title">Everything to know before blue belt</h2>
+          <p>
+            Promotions are your coach's call, but this checklist covers the knowledge, habits, and
+            reliable reactions that make a white belt safe, useful, and hard to dominate.
+          </p>
+        </div>
+
+        <div class="timeline" aria-label="White belt progression timeline">
+          <article>
+            <span>Phase 1</span>
+            <h3>First month: learn to be safe</h3>
+            <p>Tap early, frame instead of bench-pressing, protect your neck, and learn positional names.</p>
+          </article>
+          <article>
+            <span>Phase 2</span>
+            <h3>Months 2-4: build escape paths</h3>
+            <p>Mount, side control, back, closed guard, and knee-on-belly escapes become automatic.</p>
+          </article>
+          <article>
+            <span>Phase 3</span>
+            <h3>Months 5-9: add guard and passing</h3>
+            <p>Play one guard, pass three common guards, and understand grips before submissions.</p>
+          </article>
+          <article>
+            <span>Phase 4</span>
+            <h3>Months 10+: connect systems</h3>
+            <p>Chain escapes, retain guard, pass to control, finish safely, and roll with a plan.</p>
+          </article>
+        </div>
+
+        <div class="roadmap-tools">
+          <label class="search-box">
+            <span>Search skills</span>
+            <input id="roadmapSearch" type="search" placeholder="Try: mount, grip, sweep..." />
+          </label>
+          <div class="filter-tabs" aria-label="Roadmap filters">
+            <button type="button" class="is-active" data-roadmap-filter="all">All</button>
+            <button type="button" data-roadmap-filter="safety">Safety</button>
+            <button type="button" data-roadmap-filter="escape">Escapes</button>
+            <button type="button" data-roadmap-filter="guard">Guard</button>
+            <button type="button" data-roadmap-filter="passing">Passing</button>
+            <button type="button" data-roadmap-filter="standing">Standing</button>
+            <button type="button" data-roadmap-filter="rules">Rules</button>
+          </div>
+        </div>
+
+        <div class="checklist" id="roadmapList" aria-live="polite"></div>
+      </section>
+
+      <section class="section-shell muted-band" id="guards" aria-labelledby="guards-title">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">Guard directory</p>
+            <h2 id="guards-title">Common guards, recognition cues, and escape plans</h2>
+          </div>
+          <label class="search-box compact">
+            <span>Find a guard</span>
+            <input id="guardSearch" type="search" placeholder="Closed, spider, half..." />
+          </label>
+        </div>
+
+        <div class="guard-layout">
+          <aside class="guard-index" aria-label="Guard categories">
+            <button class="is-active" type="button" data-guard-filter="all">All guards</button>
+            <button type="button" data-guard-filter="beginner">Beginner core</button>
+            <button type="button" data-guard-filter="open">Open guard</button>
+            <button type="button" data-guard-filter="gi">Gi-heavy</button>
+            <button type="button" data-guard-filter="nogi">No-gi friendly</button>
+          </aside>
+          <div class="guard-grid" id="guardGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section-shell" id="escapes" aria-labelledby="escapes-title">
+        <div class="section-heading">
+          <p class="eyebrow">Escape system</p>
+          <h2 id="escapes-title">The white belt escape ladder</h2>
+          <p>
+            When you are stuck, do not invent. Protect the neck, make frames, recover inside space,
+            connect your knees and elbows, then escape to guard or come on top.
+          </p>
+        </div>
+
+        <div class="escape-board">
+          <article>
+            <span class="step-number">1</span>
+            <h3>Stop the finish</h3>
+            <p>Hands fight choking arms, elbows protect ribs, chin tucks, and you tap before damage.</p>
+          </article>
+          <article>
+            <span class="step-number">2</span>
+            <h3>Win inside space</h3>
+            <p>Forearms frame across collarbone, hips, or biceps. Your elbows return to your ribs.</p>
+          </article>
+          <article>
+            <span class="step-number">3</span>
+            <h3>Move your hips</h3>
+            <p>Bridge to create reaction, shrimp to make angle, and never stay flat when pinned.</p>
+          </article>
+          <article>
+            <span class="step-number">4</span>
+            <h3>Recover or reverse</h3>
+            <p>Half guard, full guard, turtle, single-leg, or top position are all successful exits.</p>
+          </article>
+        </div>
+
+        <div class="escape-table" role="table" aria-label="Common positions and escape priorities">
+          <div class="table-row table-head" role="row">
+            <span role="columnheader">Position</span>
+            <span role="columnheader">First priority</span>
+            <span role="columnheader">White belt escape</span>
+            <span role="columnheader">Do not</span>
+          </div>
+          <div class="table-row" role="row">
+            <span role="cell">Mount</span>
+            <span role="cell">Protect neck and elbows</span>
+            <span role="cell">Trap-and-roll, elbow-knee escape, half guard recovery</span>
+            <span role="cell">Push straight up with extended arms</span>
+          </div>
+          <div class="table-row" role="row">
+            <span role="cell">Side control</span>
+            <span role="cell">Frame near shoulder and hip</span>
+            <span role="cell">Bridge, shrimp, knee insert, underhook to knees</span>
+            <span role="cell">Turn away without hand-fighting</span>
+          </div>
+          <div class="table-row" role="row">
+            <span role="cell">Back control</span>
+            <span role="cell">Two-on-one the choking arm</span>
+            <span role="cell">Head to safe side, shoulders to mat, clear hooks</span>
+            <span role="cell">Reach back with one arm and expose your neck</span>
+          </div>
+          <div class="table-row" role="row">
+            <span role="cell">Closed guard</span>
+            <span role="cell">Posture and sleeve/collar safety</span>
+            <span role="cell">Open ankles, stand or knee wedge, control hips, pass</span>
+            <span role="cell">Put one arm in and one arm out</span>
+          </div>
+          <div class="table-row" role="row">
+            <span role="cell">Turtle</span>
+            <span role="cell">Keep elbows tight and neck hidden</span>
+            <span role="cell">Sit to guard, stand on a single, or granby when coached</span>
+            <span role="cell">Stay frozen with hands posted wide</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell muted-band" id="armor" aria-labelledby="armor-title">
+        <div class="section-heading">
+          <p class="eyebrow">Joint armor</p>
+          <h2 id="armor-title">Strengthening routines for wrists, shoulders, hips, knees, and ankles</h2>
+          <p>
+            These are general conditioning ideas, not medical care. Pain that is sharp, worsening,
+            swollen, numb, or linked to injury deserves a qualified clinician and a coach who knows.
+          </p>
+        </div>
+
+        <div class="routine-grid" id="routineGrid"></div>
+      </section>
+
+      <section class="section-shell" id="plan" aria-labelledby="plan-title">
+        <div class="section-heading">
+          <p class="eyebrow">Training structure</p>
+          <h2 id="plan-title">A simple week that makes white belts improve faster</h2>
+          <p>
+            Pick one focus at a time. Use live rounds to practice positions, not to prove you are
+            tough. Your future blue belt will thank you.
+          </p>
+        </div>
+
+        <div class="training-grid">
+          <article>
+            <h3>2 classes per week</h3>
+            <ul>
+              <li>Class 1: defensive theme, one escape, light positional rounds.</li>
+              <li>Class 2: guard or passing theme, one sweep/pass, normal rounds.</li>
+              <li>Home: 10 minutes joint armor twice weekly.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>3-4 classes per week</h3>
+            <ul>
+              <li>One day starts from bad positions: mount, side control, back.</li>
+              <li>One day starts in your chosen guard or favorite pass.</li>
+              <li>One day is lighter drilling, mobility, and technique notes.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Competition block</h3>
+            <ul>
+              <li>Read the current rules for your event and belt division.</li>
+              <li>Practice legal takedown entries, guard pulls, and first grips.</li>
+              <li>Build rounds around points: pass, stabilize, mount, back, finish.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="notes-panel">
+          <h3>White belt notebook prompts</h3>
+          <div class="prompt-grid">
+            <p>What position did I get stuck in most this week?</p>
+            <p>Which escape did I attempt before panic?</p>
+            <p>Which grip did I keep losing?</p>
+            <p>What one pass or guard will I focus on next class?</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell source-section" aria-labelledby="sources-title">
+        <div class="section-heading">
+          <p class="eyebrow">Ground rules</p>
+          <h2 id="sources-title">Coach first, rules current, health conservative</h2>
+          <p>
+            BJJ promotions vary by academy. Treat this site as a structured study guide, then defer
+            to your instructor, current competition rules, and qualified medical advice.
+          </p>
+        </div>
+        <div class="source-links">
+          <a href="https://ibjjf.com/graduation-system" target="_blank" rel="noreferrer">IBJJF graduation system</a>
+          <a href="https://ibjjf.com/books-videos" target="_blank" rel="noreferrer">IBJJF rules resources</a>
+          <a href="https://orthoinfo.aaos.org/" target="_blank" rel="noreferrer">AAOS orthopedic guidance</a>
+          <a href="https://www.nhs.uk/live-well/exercise/" target="_blank" rel="noreferrer">NHS exercise guidance</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>BJJ White Belt Bible. Train clean, tap early, ask better questions.</p>
+      <button id="resetProgress" type="button">Reset checklist</button>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

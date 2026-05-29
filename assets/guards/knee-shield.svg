@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-labelledby="title desc">
+  <title id="title">Knee shield guard diagram</title>
+  <desc id="desc">Bottom player uses a shin across the top player's torso as a frame.</desc>
+  <rect width="520" height="360" rx="18" fill="#f7f6f1"/>
+  <rect x="32" y="32" width="456" height="296" rx="14" fill="#f4dfd3" stroke="#e0bea9" stroke-width="3"/>
+  <circle cx="300" cy="84" r="28" fill="#17483a"/>
+  <rect x="250" y="110" width="98" height="120" rx="38" fill="#17483a"/>
+  <path d="M258 140 C212 158 184 188 166 226" fill="none" stroke="#17483a" stroke-width="24" stroke-linecap="round"/>
+  <path d="M338 140 C382 156 414 184 430 222" fill="none" stroke="#17483a" stroke-width="24" stroke-linecap="round"/>
+  <path d="M276 222 C246 260 226 286 198 314" fill="none" stroke="#17483a" stroke-width="28" stroke-linecap="round"/>
+  <path d="M328 224 C356 256 384 278 420 296" fill="none" stroke="#17483a" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="192" cy="268" r="27" fill="#ffffff" stroke="#161816" stroke-width="3"/>
+  <rect x="154" y="184" width="94" height="80" rx="30" transform="rotate(-22 201 224)" fill="#ffffff" stroke="#161816" stroke-width="3"/>
+  <path d="M214 202 C256 178 304 168 356 174" fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round"/>
+  <path d="M214 202 C256 178 304 168 356 174" fill="none" stroke="#161816" stroke-width="5" stroke-linecap="round"/>
+  <path d="M176 250 C148 276 116 292 82 294" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round"/>
+  <path d="M224 252 C258 292 310 304 364 292" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round"/>
+  <text x="260" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#65716c">Knee shield</text>
+</svg>

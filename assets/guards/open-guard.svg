@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-labelledby="title desc">
+  <title id="title">Open guard diagram</title>
+  <desc id="desc">Bottom player keeps feet between their body and a standing top player.</desc>
+  <rect width="520" height="360" rx="18" fill="#f7f6f1"/>
+  <rect x="32" y="32" width="456" height="296" rx="14" fill="#dbe9f2" stroke="#c7d7df" stroke-width="3"/>
+  <circle cx="260" cy="72" r="28" fill="#17483a"/>
+  <rect x="222" y="104" width="76" height="96" rx="30" fill="#17483a"/>
+  <path d="M226 128 C188 146 164 176 152 214" fill="none" stroke="#17483a" stroke-width="22" stroke-linecap="round"/>
+  <path d="M294 128 C332 146 356 176 368 214" fill="none" stroke="#17483a" stroke-width="22" stroke-linecap="round"/>
+  <path d="M236 198 C214 238 202 276 202 310" fill="none" stroke="#17483a" stroke-width="24" stroke-linecap="round"/>
+  <path d="M284 198 C306 238 318 276 318 310" fill="none" stroke="#17483a" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="260" cy="276" r="27" fill="#ffffff" stroke="#161816" stroke-width="3"/>
+  <rect x="214" y="218" width="92" height="54" rx="24" fill="#ffffff" stroke="#161816" stroke-width="3"/>
+  <path d="M224 228 C176 204 144 170 128 128" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round"/>
+  <path d="M296 228 C344 204 376 170 392 128" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="144" cy="126" r="12" fill="#ffffff" stroke="#161816" stroke-width="3"/>
+  <circle cx="376" cy="126" r="12" fill="#ffffff" stroke="#161816" stroke-width="3"/>
+  <path d="M226 270 C190 296 150 306 106 300" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
+  <path d="M294 270 C330 296 370 306 414 300" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
+  <text x="260" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#65716c">Open guard</text>
+</svg>
